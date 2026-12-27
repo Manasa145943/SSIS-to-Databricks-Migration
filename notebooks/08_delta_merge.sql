@@ -1,0 +1,3 @@
+-- Day 8 Delta MERGE upsert
+-- MERGE INTO members_dim AS target USING new_members AS source ON target.member_id=source.member_id WHEN MATCHED THEN UPDATE SET city=source.city WHEN NOT MATCHED THEN INSERT (member_id,name,city) VALUES (source.member_id,source.name,source.city);
+-- rerun idempotent no duplicates

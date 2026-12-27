@@ -1,0 +1,2 @@
+-- Day 9 SCD
+-- Type1 update old city gone. Type2 close old effective_end/is_current false, insert new effective_start/is_current true. Same city nothing, missing nothing.
